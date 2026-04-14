@@ -1,7 +1,6 @@
 This document aims to establish a standard when submitting a Pull Request in this project.
 
-#### NB:
-
+**NB:**
 - If the task you are working on does not exist yet, please add it to the list of issues first, along with adding descriptions of the task. This ensures that the person reviewing your code understands what you have worked on and that it aligns with the application's needs.
 - Before initiating a Pull Request, it is beneficial to periodically merge in the latest version of the main branch. This practice helps reduce the likelihood of your code deviating significantly from the main branch, minimizing potential conflicts.
 
