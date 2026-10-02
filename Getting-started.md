@@ -22,7 +22,7 @@ To set up the development environment with DHIS2 as the backend server, run this
 
 To work with the instance hosted on the AWS server, run:
 
-`npx dhis-portal --target=http://44.201.42.6:8080`
+`npx dhis-portal --target=<test-server-url>`
 
 ### Get it running on your local machine ###
 Navigate to the folder where the project's source code is saved, 
