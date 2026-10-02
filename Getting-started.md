@@ -22,7 +22,7 @@ To set up the development environment with DHIS2 as the backend server, run this
 
 To work with the instance hosted on the AWS server, run:
 
-`npx dhis-portal --target=<test-server-url>`
+`npx dhis-portal --target=https://pridec.pivot-dashboard.org/demo)`
 
 ### Get it running on your local machine ###
 Navigate to the folder where the project's source code is saved, 
